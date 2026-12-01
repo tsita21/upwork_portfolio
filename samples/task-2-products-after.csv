@@ -1,0 +1,8 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Price,Variant Inventory Qty,Image Src,Status
+canvas-tote-bag,Canvas Tote Bag,<p>Strong cotton canvas tote bag with a long handle.</p>,Sunrise Goods,Bags,"bags, new",TRUE,Title,Default Title,TOTE-NAT,14.99,40,,active
+ceramic-mug-350ml,Ceramic Mug 350ml,"<p>White ceramic mug, dishwasher safe.</p>",Sunrise Goods,Kitchen,"kitchen, new",TRUE,Title,Default Title,MUG-WHT,9.50,60,,active
+cotton-t-shirt,Cotton T-Shirt,<p>Soft 100% cotton t-shirt.</p>,Sunrise Goods,Clothing,"clothing, new",TRUE,Size,S,TS-S,18.00,25,,active
+cotton-t-shirt,,,,,,,,M,TS-M,18.00,30,,
+cotton-t-shirt,,,,,,,,L,TS-L,18.00,20,,
+bamboo-desk-organizer,Bamboo Desk Organizer,<p>Bamboo desk organizer with 4 compartments.</p>,Sunrise Goods,Office,"office, new",TRUE,Title,Default Title,DESK-BAM,22.00,15,,active
+stainless-water-bottle-750ml,Stainless Steel Water Bottle 750ml,<p>Keeps drinks cold for 24 hours.</p>,Sunrise Goods,Drinkware,"drinkware, new",TRUE,Title,Default Title,BTL-750,16.75,35,,active

@@ -1,0 +1,9 @@
+SUPPLIER NOTES - Sunrise Goods (type these into a Shopify product file)
+
+1) Canvas tote bag, natural colour, strong cotton canvas with a long handle. Price 14.99. We have 40. Code TOTE-NAT. Category: bags.
+2) Ceramic mug 350ml in white, dishwasher safe. 9.50 each, stock 60, code MUG-WHT. Category: kitchen.
+3) Cotton t-shirt, soft 100% cotton, sizes S M and L. All 18.00. Stock: S 25, M 30, L 20. Codes TS-S, TS-M, TS-L. Category: clothing.
+4) Bamboo desk organizer with 4 compartments. 22.00. 15 in stock. Code DESK-BAM. Category: office.
+5) Stainless steel water bottle 750ml keeps drinks cold 24h. 16.75. Stock 35. Code BTL-750. Category: drinkware.
+
+Rules: vendor is Sunrise Goods for all. Tags = category + "new". Status = active. Handle = title in lowercase with dashes.
